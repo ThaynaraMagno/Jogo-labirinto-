@@ -10,7 +10,12 @@
 #include "lights.h"
 #include <vector>
 #include <algorithm>
-
+#ifndef GL_LIGHT_MODEL_COLOR_CONTROL
+#define GL_LIGHT_MODEL_COLOR_CONTROL 0x81F8
+#endif
+#ifndef GL_SEPARATE_SPECULAR_COLOR
+#define GL_SEPARATE_SPECULAR_COLOR 0x81FA
+#endif
 // ---------- Lanterna: luz fixa NA CAMERA (posicao definida antes do gluLookAt)
 void setupFlashlight(bool intro) {
     bool viva = (!intro && flashOn && battery > 0.0f);
