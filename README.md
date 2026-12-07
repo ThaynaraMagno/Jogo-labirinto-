@@ -1,4 +1,4 @@
-# Labirinto 3D:
+# Labirinto 3D
 
 Projeto final da disciplina de **Computação Gráfica** (2026-2), Prof. Davi Santos.
 Desenvolvido em **C++ com OpenGL 2.1 (pipeline fixo) e GLUT**
@@ -100,8 +100,8 @@ Um jogo de terror/exploração em primeira pessoa com **3 fases**, cada uma com 
 ```bash
 sudo apt-get update
 sudo apt-get install g++ make freeglut3-dev
-git clone <URL_DO_REPOSITORIO>
-cd <PASTA_DO_REPOSITORIO>
+git clone https://github.com/ThaynaraMagno/Jogo-labirinto-
+cd Jogo-labirinto-
 make
 ./labirinto
 ```
